@@ -30,6 +30,7 @@ Das Tool erledigt für dich:
   ganz automatisch *(ab Version 1.1.0)*
 - ⚙️ **Einstellungen** – Uhrzeit des täglichen Laufs, Update-Modus, Hell/Dunkel, Passwort ändern
 - 🌙 **Dunkelmodus** – automatisch nach Geräteeinstellung oder fest eingestellt
+- ☕ **Kostenlos** – wer mag, kann die Weiterentwicklung freiwillig [auf Ko-fi unterstützen](#rewardstool-unterstützen)
 
 ---
 
@@ -188,7 +189,8 @@ geht das nur am Rechner selbst – so kann dir niemand im Heimnetz zuvorkommen.
 
 **Oben:** Punktestand (mit Punkten, die bereit zum Anfordern sind), Fortschritt der PC-Suche, dein in Rewards
 gesetztes **Ziel** mit Fortschritt und Prognose („Noch X Tage bis zum Ziel“ bzw. bis x2, x3 …), letzter Lauf, nächster geplanter Lauf.
-Rechts oben zeigt ein Schild, ob das Tool **„Bereit“** ist oder gerade arbeitet.
+Rechts oben zeigt ein Schild, ob das Tool **„Bereit“** ist oder gerade arbeitet. Neben dem Logo führt der kleine Knopf **„Unterstützen“**
+zur freiwilligen Ko-fi-Seite.
 
 **Knöpfe:**
 
@@ -210,6 +212,7 @@ Im Fuß der Seite steht die installierte Version.
 | **Täglicher Lauf** | Mit dem Schieberegler an (grün) oder aus (rot) schalten, z. B. im Urlaub. Der Regler steht auch auf der Startseite. Außerdem die Uhrzeit ändern. |
 | **Updates** | *Manuell* (Standard): neue Versionen werden angezeigt, du installierst per Knopfdruck. *Automatisch*: wird installiert, sobald kein Lauf aktiv ist. |
 | **Passwort ändern** | Neues Passwort fürs Webinterface; andere Geräte werden abgemeldet |
+| **RewardsTool unterstützen** | Link zur freiwilligen Unterstützung auf Ko-fi |
 
 ### Bei Microsoft anmelden über das Webinterface
 
@@ -314,6 +317,18 @@ In der Datei `config.json` (mit dem Editor öffnen):
 | `"activities": { "topic_queries": … }` | Suchbegriffe für „Auf Bing erkunden“-Themen (Text oder Liste mehrerer Begriffe) |
 
 Alles Weitere für Fortgeschrittene (Befehle, Technik) steht in **[TECHNIK.md](TECHNIK.md)**.
+
+---
+
+## RewardsTool unterstützen
+
+RewardsTool ist kostenlos und bleibt es auch. Ich entwickle es in meiner Freizeit. Wenn dir das Tool hilft und du
+die Weiterentwicklung unterstützen möchtest, freue ich mich über einen Kaffee auf Ko-fi. Das ist natürlich völlig
+freiwillig. Im Webinterface findest du den Link auch neben dem Logo und unter Einstellungen.
+
+<a href="https://ko-fi.com/soetbaer"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="RewardsTool auf Ko-fi unterstützen"></a>
+
+Genauso helfen Rückmeldungen, Fehlerberichte und Ideen unter [Issues](https://github.com/soetbaer/RewardsTool/issues).
 
 ---
 
